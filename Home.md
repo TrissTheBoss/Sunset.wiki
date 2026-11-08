@@ -4,8 +4,10 @@ Sunset is a free, lifetime, pure-Rust reimplementation of the Minecraft Java
 Edition client and integrated single-player game, working toward 100% vanilla
 parity with **Java Edition 26.3**.
 
-**Current status: M0 — First useful pixels.** A playable build renders a small
-authored block world with a free-fly camera and an on-screen HUD.
+**Current status: M1 — A small Creative building loop.** A playable build
+renders an authored block world you can walk around and edit: first-person
+movement with jumping, Creative block breaking/placing, a nine-slot hotbar, and
+save/reopen.
 
 ## Start here
 

@@ -19,18 +19,21 @@ This opens a window showing a small authored block world centered on the origin.
 > [README](https://github.com/TrissTheBoss/Sunset/blob/main/README.md) →
 > "Building on this machine".
 
-## Controls (M0 debug camera)
+## Controls
 
 | Input | Action |
 | --- | --- |
 | Mouse look | Look around (while cursor captured) |
-| `W` `A` `S` `D` | Move |
-| `Space` / `Left Shift` | Move up / down |
-| `Left click` | Capture cursor |
+| `W` `A` `S` `D` | Walk |
+| `Space` | Jump |
+| `Left click` | Break the targeted block (or capture cursor) |
+| `Right click` | Place the selected hotbar block |
+| `1` … `9` | Select a hotbar slot |
+| `F5` | Save world + player state |
 | `Esc` | Release cursor |
 
 ## Limitations
 
-- Authored `sunset:*` block colors stand in for target textures (no visual parity yet).
+- Authored `minecraft:*` block colors stand in for target textures (no visual parity yet).
 - No login, launcher, networking, or asset import.
-- Free debug camera, not yet the playable player controller.
+- No pause menu yet (save is manual via `F5`).
