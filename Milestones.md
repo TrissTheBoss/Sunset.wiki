@@ -7,8 +7,8 @@ Sunset progresses through milestones defined in the
 | --- | --- | --- |
 | M0 | First useful pixels | ✅ Complete |
 | M1 | A small Creative building loop | ✅ Complete |
-| M2 | Representative building world + target resources | 🔜 Next |
-| M3 | First Survival progression | Not started |
+| M2 | Prove that the foundation can grow | ✅ Complete |
+| M3 | First Survival progression | 🔜 Next |
 | M4 | Ordinary target-server play + generated worlds | Not started |
 | M5 | Systematic expansion across vanilla families | Not started |
 | M6 | Full baseline release candidate | Not started |
