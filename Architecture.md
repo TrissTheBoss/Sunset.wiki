@@ -3,11 +3,15 @@
 Sunset is a two-crate Rust workspace:
 
 - **`sunset-core`** — the authoritative world model, pure Rust with no windowing
-  or GPU: a namespaced block registry, 16×16×64 chunks, a sparse world, and
-  authored fixtures. This is the durable game-state model that gameplay,
-  simulation, and (later) persistence/protocol will share.
-- **`sunset`** — the application adapter (Bevy 0.20.1): window, input, the free
-  camera, chunk meshing, and the HUD.
+  or GPU: a namespaced block registry, 16×16×64 chunks, a sparse world, the
+  player/inventory/recipe/furnace/chest simulation, and authored fixtures. This
+  is the durable game-state model that gameplay, simulation, and (later)
+  persistence/protocol will share.
+- **`sunset`** — the application adapter (raw `winit` + `wgpu`): window, input,
+  the first-person camera, chunk meshing, the textured HUD + container UI, and
+  the modular widget system.
+
+Content is data-driven through registries — see [Modability](Modability).
 
 Geometry is meshed from the same block/chunk representation gameplay uses; faces
 are culled against air, including across chunk boundaries.

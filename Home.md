@@ -4,16 +4,18 @@ Sunset is a free, lifetime, pure-Rust reimplementation of the Minecraft Java
 Edition client and integrated single-player game, working toward 100% vanilla
 parity with **Java Edition 26.3**.
 
-**Current status: M2 — Prove that the foundation can grow.** The block model
-now supports non-full-cube slabs, transparent glass, and orientable logs, with
-durable saves and a deterministic replay test — all without rewriting the core
-world/collision/render/save boundaries.
+**Current status: M3 — First survival progression, plus a textured HUD and
+container UI.** Items, drops, crafting, tools, a furnace, a chest, and
+health/damage/death are in place, with a data-driven block/item/recipe registry
+and a modular UI (custom textures + buttons). The renderer is a raw `winit` +
+`wgpu` path (the former Bevy adapter was removed for performance).
 
 ## Start here
 
 - [Getting Started](Getting-Started) — build, run, and controls
 - [Milestones](Milestones) — roadmap and current progress
 - [Architecture](Architecture) — how the code is organized
+- [Modability](Modability) — how content is registered and extended
 - [Development Process](Development-Process) — how changes are committed
 
 ## Source documents (in the repository)
